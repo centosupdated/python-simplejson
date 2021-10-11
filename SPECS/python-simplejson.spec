@@ -3,8 +3,8 @@
 %bcond_without tests
 
 Name:           python-simplejson
-Version:        3.17.2
-Release:        4%{?dist}
+Version:        3.17.5
+Release:        1%{?dist}
 Summary:        Simple, fast, extensible JSON encoder/decoder for Python
 
 # The main code is licensed MIT.
@@ -90,6 +90,15 @@ rm docs/.nojekyll
 %{python3_sitearch}/simplejson-%{version}-py*.egg-info/
 
 %changelog
+* Wed Aug 25 2021 Fabian Affolter <mail@fabian-affolter.ch> - 3.17.5-1
+- Update to latest upstream release 3.17.5 (rhbz#1980936)
+
+* Fri Jul 23 2021 Fedora Release Engineering <releng@fedoraproject.org> - 3.17.2-6
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_35_Mass_Rebuild
+
+* Thu Jun 03 2021 Python Maint <python-maint@redhat.com> - 3.17.2-5
+- Rebuilt for Python 3.10
+
 * Wed Jan 27 2021 Fedora Release Engineering <releng@fedoraproject.org> - 3.17.2-4
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_34_Mass_Rebuild
 
